@@ -1,17 +1,10 @@
-# What's changed
+# What's new
 
-## 0.5.2
+### 0.5.2
+You can now skip the startup movie when waking your Deck. I also toned down the menu colours.
 
-I like having a boot animation. I don't need to watch it every time I wake the Deck up. There's a switch for that under **Startup** now.
+### 0.5.1
+Each animation now has its scaling options right underneath it.
 
-I also toned down the coloured lines in the menu a bit.
-
-## 0.5.1
-
-Three dropdowns all called “Scaling” turned out to be a terrible idea. Each one now sits with the animation it controls and has its own label.
-
-## 0.5.0
-
-- Fixed the boot animation. I was using the wrong filename for the SteamOS override.
-- Fixed scaling when Steam plays a suspend animation in a separate window.
-- Made **Manage downloads** open an actual list. You can see file sizes, check which clips are in use and remove the ones you're done with.
+### 0.5.0
+Fixed boot playback and suspend scaling. You can also see which downloads are in use and delete the rest.
