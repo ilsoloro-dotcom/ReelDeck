@@ -21,4 +21,3 @@ I wanted to preview clips from [Steam Deck Repo](https://steamdeckrepo.com/) wit
 
 > Yep, I vibe coded this with Codex. I tested it on my Steam Deck OLED running SteamOS 3.9.10. If it breaks, [tell me what happened](https://github.com/ilsoloro-dotcom/ReelDeck/issues) and include your SteamOS version.
 
-— jetzoo
